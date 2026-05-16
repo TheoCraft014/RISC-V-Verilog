@@ -1,5 +1,6 @@
 # RISC-V-Verilog
-This project implement s32-bit pipelined RISC-V processor with hazards detection in Verilog using the 5 stages: Fetch(IF), Decode(ID), Execute(EX), Memory(MB) and Writeback(WB).
+
+  This project implement s32-bit pipelined RISC-V processor with hazards detection in Verilog using the 5 stages: Fetch(IF), Decode(ID), Execute(EX), Memory(MB) and Writeback(WB).
 
 The design includes:
 
@@ -10,9 +11,9 @@ Branch handling
 Data memory interface
 Register write-back logic
 
-A complete simulation testbench test_riscv_stud.v is avalaible
-The full RISC-V pipeline is implemented in top.v, which controls the whole logic. It is divided
-into submodules for each stage (IF,ID,EX,MEM,WB) separated by pipeline stages.
+  A complete simulation testbench test_riscv_stud.v is avalaible.
+  The full RISC-V pipeline is implemented in top.v, which controls the whole logic. It is divided into submodules for each stage (IF,ID,EX,MEM,WB) separated by pipeline stages.
+  Each instruction is in the form of a binary code, read in the fetch instruction from code_stud.mem in the instruction_memory.v file.
 
 The RISC-V pipe has the input variables: 
 -clk:	Processor clock signal
